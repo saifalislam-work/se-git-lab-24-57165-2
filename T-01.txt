@@ -1,0 +1,8 @@
+T-01: User Login
+User Story:
+As a BRTA Head, I want to register then log in using my username and password so that i can securely accessmy account
+Acceptance Criteria:
+1.User can register as BRTA HEAD
+2.User can enter a username and password.
+3. Valid credentials allow login.
+4 Invalid credentials display an error message
