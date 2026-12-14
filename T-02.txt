@@ -1,0 +1,9 @@
+T-02: Monitor Vehicle Registration
+User Story:
+As a BRTA HEAD, I Want tomonitor vehicle registration activities so that I can oversee registration records and track the overall registration process.
+
+Acceptance Criteria:
+1. BRTA Head can View vehicle registration records.
+2. BRTA Head can monitor registration status.
+3. BRTA Head can track approved and pending registrations.
+4. BRTA Head can review registration information.
